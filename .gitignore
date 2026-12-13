@@ -1,0 +1,8 @@
+.DS_Store
+jeu/.partie-en-cours.json*
+__pycache__/
+# Claudius's voice: audio generated on demand (edge-tts), never committed
+jeu/voix/
+outils/voix/.venv/
+outils/tests/node_modules
+outils/tests/captures/
